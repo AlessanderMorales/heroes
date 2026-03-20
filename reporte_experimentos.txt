@@ -1,0 +1,132 @@
+INTRODUCCION: EL RETO
+Startup de bioingenieria que compite por crear un superheroe con algoritmo genetico.
+
+FASE 1 - DISENO DEL CONTRATO
+Startup: GenForge Labs
+Filosofia: Mutante controlado: gran poder especial, pero seguro y estable
+Funcion fitness (resumen): combinacion lineal + interacciones no lineales con penalizacion por riesgo.
+Justificacion: Nuestra funcion prioriza Poder Especial y Control Etico porque queremos heroes muy fuertes sin que se vuelvan peligrosos. Usamos una combinacion lineal de todos los atributos para valorar utilidad general, y agregamos interacciones no lineales: sinergia poder-control y penalizaciones por sobrecarga o desbalance. Asi evitamos el perfil trivial de todos los genes en 10 y favorecemos un heroe potente, controlado y util en situaciones reales.
+
+FASE 2 - CONSTRUCCION Y EXPERIMENTACION
+Semillas por configuracion: 42, 7, 21, 84, 101
+
+REGISTRO DE CONFIGURACIONES
+Formato: mejor | peor | promedio (sobre 5 ejecuciones)
+01. seleccion=torneo    | cruce=dos_puntos | mutacion=0.10 (media)
+    mejor=342.00 | peor=337.00 | promedio=341.00 | gen_mejor_prom=20.60 | div_prom=0.598
+    observacion: Balance razonable entre exploracion y explotacion.
+02. seleccion=torneo    | cruce=un_punto   | mutacion=0.10 (media)
+    mejor=342.00 | peor=338.00 | promedio=340.20 | gen_mejor_prom=18.80 | div_prom=0.602
+    observacion: Balance razonable entre exploracion y explotacion.
+03. seleccion=torneo    | cruce=uniforme   | mutacion=0.10 (media)
+    mejor=342.00 | peor=336.00 | promedio=340.00 | gen_mejor_prom=16.60 | div_prom=0.606
+    observacion: Balance razonable entre exploracion y explotacion.
+04. seleccion=torneo    | cruce=dos_puntos | mutacion=0.02 (muy baja)
+    mejor=342.00 | peor=334.00 | promedio=339.60 | gen_mejor_prom=19.60 | div_prom=0.161
+    observacion: Convergencia muy agresiva; riesgo de estancamiento prematuro.
+05. seleccion=torneo    | cruce=uniforme   | mutacion=0.02 (muy baja)
+    mejor=342.00 | peor=332.00 | promedio=338.40 | gen_mejor_prom=14.80 | div_prom=0.181
+    observacion: Convergencia muy agresiva; riesgo de estancamiento prematuro.
+06. seleccion=torneo    | cruce=dos_puntos | mutacion=0.30 (alta)
+    mejor=341.00 | peor=334.00 | promedio=337.00 | gen_mejor_prom=24.40 | div_prom=0.952
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+07. seleccion=torneo    | cruce=un_punto   | mutacion=0.02 (muy baja)
+    mejor=340.00 | peor=332.00 | promedio=335.80 | gen_mejor_prom=16.00 | div_prom=0.156
+    observacion: Convergencia muy agresiva; riesgo de estancamiento prematuro.
+08. seleccion=torneo    | cruce=un_punto   | mutacion=0.30 (alta)
+    mejor=340.00 | peor=327.00 | promedio=335.60 | gen_mejor_prom=24.40 | div_prom=0.953
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+09. seleccion=ruleta    | cruce=dos_puntos | mutacion=0.10 (media)
+    mejor=341.00 | peor=327.00 | promedio=335.20 | gen_mejor_prom=19.00 | div_prom=0.879
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+10. seleccion=ruleta    | cruce=uniforme   | mutacion=0.10 (media)
+    mejor=337.00 | peor=332.00 | promedio=334.60 | gen_mejor_prom=20.60 | div_prom=0.888
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+11. seleccion=mejores   | cruce=dos_puntos | mutacion=0.02 (muy baja)
+    mejor=341.00 | peor=327.00 | promedio=334.40 | gen_mejor_prom=31.60 | div_prom=0.888
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+12. seleccion=mejores   | cruce=uniforme   | mutacion=0.02 (muy baja)
+    mejor=342.00 | peor=322.00 | promedio=333.80 | gen_mejor_prom=25.60 | div_prom=0.895
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+13. seleccion=ruleta    | cruce=uniforme   | mutacion=0.02 (muy baja)
+    mejor=336.00 | peor=329.00 | promedio=333.80 | gen_mejor_prom=24.60 | div_prom=0.655
+    observacion: Balance razonable entre exploracion y explotacion.
+14. seleccion=ruleta    | cruce=dos_puntos | mutacion=0.02 (muy baja)
+    mejor=337.00 | peor=330.00 | promedio=333.00 | gen_mejor_prom=15.20 | div_prom=0.653
+    observacion: Balance razonable entre exploracion y explotacion.
+15. seleccion=mejores   | cruce=un_punto   | mutacion=0.02 (muy baja)
+    mejor=339.00 | peor=323.00 | promedio=332.60 | gen_mejor_prom=27.40 | div_prom=0.885
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+16. seleccion=torneo    | cruce=uniforme   | mutacion=0.30 (alta)
+    mejor=335.00 | peor=329.00 | promedio=332.20 | gen_mejor_prom=15.80 | div_prom=0.972
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+17. seleccion=ruleta    | cruce=un_punto   | mutacion=0.10 (media)
+    mejor=334.00 | peor=328.00 | promedio=331.20 | gen_mejor_prom=19.80 | div_prom=0.851
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+18. seleccion=ruleta    | cruce=un_punto   | mutacion=0.02 (muy baja)
+    mejor=337.00 | peor=323.00 | promedio=330.60 | gen_mejor_prom=22.40 | div_prom=0.617
+    observacion: Balance razonable entre exploracion y explotacion.
+19. seleccion=aleatoria | cruce=un_punto   | mutacion=0.02 (muy baja)
+    mejor=336.00 | peor=306.00 | promedio=326.40 | gen_mejor_prom=24.20 | div_prom=0.701
+    observacion: Balance razonable entre exploracion y explotacion.
+20. seleccion=mejores   | cruce=dos_puntos | mutacion=0.10 (media)
+    mejor=333.00 | peor=314.00 | promedio=323.40 | gen_mejor_prom=19.60 | div_prom=0.990
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+21. seleccion=ruleta    | cruce=uniforme   | mutacion=0.30 (alta)
+    mejor=331.00 | peor=309.00 | promedio=323.20 | gen_mejor_prom=20.40 | div_prom=0.981
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+22. seleccion=aleatoria | cruce=un_punto   | mutacion=0.10 (media)
+    mejor=333.00 | peor=314.00 | promedio=323.00 | gen_mejor_prom=21.60 | div_prom=0.930
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+23. seleccion=ruleta    | cruce=dos_puntos | mutacion=0.30 (alta)
+    mejor=330.00 | peor=310.00 | promedio=322.80 | gen_mejor_prom=22.20 | div_prom=0.975
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+24. seleccion=ruleta    | cruce=un_punto   | mutacion=0.30 (alta)
+    mejor=333.00 | peor=300.00 | promedio=320.80 | gen_mejor_prom=14.60 | div_prom=0.988
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+25. seleccion=aleatoria | cruce=dos_puntos | mutacion=0.02 (muy baja)
+    mejor=336.00 | peor=310.00 | promedio=320.60 | gen_mejor_prom=13.20 | div_prom=0.755
+    observacion: Balance razonable entre exploracion y explotacion.
+26. seleccion=mejores   | cruce=uniforme   | mutacion=0.10 (media)
+    mejor=335.00 | peor=302.00 | promedio=319.40 | gen_mejor_prom=20.00 | div_prom=0.993
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+27. seleccion=mejores   | cruce=un_punto   | mutacion=0.10 (media)
+    mejor=329.00 | peor=307.00 | promedio=317.60 | gen_mejor_prom=15.00 | div_prom=0.970
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+28. seleccion=aleatoria | cruce=dos_puntos | mutacion=0.10 (media)
+    mejor=334.00 | peor=306.00 | promedio=317.00 | gen_mejor_prom=22.20 | div_prom=0.924
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+29. seleccion=aleatoria | cruce=uniforme   | mutacion=0.02 (muy baja)
+    mejor=330.00 | peor=305.00 | promedio=316.80 | gen_mejor_prom=16.60 | div_prom=0.742
+    observacion: Balance razonable entre exploracion y explotacion.
+30. seleccion=aleatoria | cruce=un_punto   | mutacion=0.30 (alta)
+    mejor=320.00 | peor=303.00 | promedio=313.80 | gen_mejor_prom=7.60 | div_prom=0.982
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+31. seleccion=mejores   | cruce=dos_puntos | mutacion=0.30 (alta)
+    mejor=324.00 | peor=300.00 | promedio=312.00 | gen_mejor_prom=11.60 | div_prom=0.998
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+32. seleccion=mejores   | cruce=un_punto   | mutacion=0.30 (alta)
+    mejor=325.00 | peor=283.00 | promedio=310.60 | gen_mejor_prom=12.00 | div_prom=0.993
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+33. seleccion=aleatoria | cruce=uniforme   | mutacion=0.10 (media)
+    mejor=319.00 | peor=298.00 | promedio=308.00 | gen_mejor_prom=14.00 | div_prom=0.944
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+34. seleccion=aleatoria | cruce=dos_puntos | mutacion=0.30 (alta)
+    mejor=324.00 | peor=292.00 | promedio=307.00 | gen_mejor_prom=8.60 | div_prom=0.988
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+35. seleccion=aleatoria | cruce=uniforme   | mutacion=0.30 (alta)
+    mejor=321.00 | peor=287.00 | promedio=305.40 | gen_mejor_prom=4.60 | div_prom=0.988
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+36. seleccion=mejores   | cruce=uniforme   | mutacion=0.30 (alta)
+    mejor=316.00 | peor=291.00 | promedio=304.20 | gen_mejor_prom=8.20 | div_prom=0.995
+    observacion: Mucha diversidad, pero costo en explotacion (fitness menor).
+
+RESPUESTAS GUIA (RESUMEN)
+Mejor fitness: seleccion=torneo    | cruce=dos_puntos | mutacion=0.10 (media)
+Convergencia rapida: revisar menor gen_mejor_prom en el registro.
+Convergencia prematura: suele aparecer cuando la diversidad promedio cae mucho.
+Hipotesis de bloques constructivos: cruces de 1 y 2 puntos preservan bloques utiles; uniforme explora mas.
+Rol de mutacion: baja explota, alta explora; nivel medio suele equilibrar ambos efectos.
+
+Mejor individuo observado: [8, 8, 10, 8, 8, 8, 10, 10]
+Grafico: C:\Users\hp\Documents\sistemas iteligentes\heroes\curva_mejor_configuracion.png
